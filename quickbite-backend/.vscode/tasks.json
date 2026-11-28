@@ -1,0 +1,77 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "QuickBite Eureka Server",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"-f",
+				"eureka-server/pom.xml",
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "QuickBite API Gateway",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"-f",
+				"api-gateway/pom.xml",
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "QuickBite Auth Service",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"-f",
+				"auth-service/pom.xml",
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "QuickBite Restaurant Service",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"-f",
+				"restaurant-service/pom.xml",
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "QuickBite Order Service",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"-f",
+				"order-service/pom.xml",
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "QuickBite Payment Service",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"-f",
+				"payment-service/pom.xml",
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

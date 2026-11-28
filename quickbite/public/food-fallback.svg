@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">QuickBite food</title>
+  <desc id="desc">A warm bowl of food on a plate</desc>
+  <rect width="800" height="520" fill="#fff3e8"/>
+  <ellipse cx="400" cy="390" rx="245" ry="48" fill="#e8b28d"/>
+  <path d="M210 270c20 115 88 170 190 170s170-55 190-170H210Z" fill="#ef6b3e"/>
+  <ellipse cx="400" cy="270" rx="190" ry="65" fill="#ffd39f"/>
+  <path d="M260 270c25-75 75-105 140-105s115 30 140 105c-55 35-225 35-280 0Z" fill="#d96b2b"/>
+  <circle cx="330" cy="240" r="22" fill="#f7b733"/>
+  <circle cx="390" cy="215" r="19" fill="#ef8c32"/>
+  <circle cx="450" cy="245" r="24" fill="#f4c45d"/>
+  <path d="M322 174c18-28 36-28 54 0M410 169c18-28 36-28 54 0" fill="none" stroke="#4f9b55" stroke-width="13" stroke-linecap="round"/>
+</svg>
